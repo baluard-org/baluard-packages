@@ -8,20 +8,20 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Baluard package repository
-Date: Mon, 30 Nov 2026 03:05:19 UTC
+Date: Mon, 30 Nov 2026 21:47:10 UTC
 MD5Sum:
- 0d0ae04d1bb7527f4f45993a0955e986 1330 main/binary-amd64/Packages
- d4570e77ede37b818d24821f68d6dd4a 624 main/binary-amd64/Packages.gz
+ fa92ce27195383e80ebf57ca26ce0990 1332 main/binary-amd64/Packages
+ f471c715d4207957d08a26707fdee68f 623 main/binary-amd64/Packages.gz
 SHA256:
- 6c3cb6109826878aa52b473cf1075281ea79dccdada916886f7b176268d7743d 1330 main/binary-amd64/Packages
- 7e1797d9ae7955304330d20e4505c67f1b4ec1dd202e441c14f2dd6475e8401c 624 main/binary-amd64/Packages.gz
+ bd37e06f2085ef305b5c9e4ceb826faea986892cc9c7a61f920caa667a33e355 1332 main/binary-amd64/Packages
+ b4e17231abb4196e64e1fae74db7cd39a3e0a1bad2c286a38ce75a64f97f7427 623 main/binary-amd64/Packages.gz
 SHA512:
- 3c19b08fa0db19717bfef17070319dabaea0499beded277d5ca07d8d3d7bb1c31cc71bd4f2675e024a707818723d424eced241b87ad940456459919ef6fc4d12 1330 main/binary-amd64/Packages
- babd105354d646720501a1813ac3926c2f0a7bcb54e794c349966eca7bc1911b5168e16733b6c63ec32b89744ea7dc1d6c2b3be82e2d3beee89f85bea73d91e3 624 main/binary-amd64/Packages.gz
+ 45c479b801233157fdbf6360780d9eb2fbbe56e9ce07d65872a675ac66075e83d2b11122238fc5c63b9c88e02acb3b5ee6ab0c9c967184ac56f9a96af09e0114 1332 main/binary-amd64/Packages
+ fff123e139ee22344e7992869612f9b865d58fe199586d02408c3e39060d5afd4a3831e6e5f04ed6ea654b5940d2a842cb90379a33e5b3c8ab75d11a285a1d27 623 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQiMxDqvxq2/ua93z4qUx1U5tdIBAUCawzn7wAKCRAqUx1U5tdI
-BMYiAP48Dkjnqu3tW/q0SzJ7DmyGQ5DQH365rjFprC11zNnudQEAxbRSv6sJDCXP
-3aFMYA/btvmUjf7BfQFXp/rKyKx/5g8=
-=Ccc1
+iHUEARYKAB0WIQQiMxDqvxq2/ua93z4qUx1U5tdIBAUCaw3u3gAKCRAqUx1U5tdI
+BFXBAP9uG6+9eLtM1l9gILvtXi6uN23Ct4p5lC/je77gJ5cvhAEA0xdQbQ8yRyoO
+4fYQXkrrmlCTSwQlGEGwl7sbQbVh6Ag=
+=sGD/
 -----END PGP SIGNATURE-----
