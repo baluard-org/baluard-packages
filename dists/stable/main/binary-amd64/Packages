@@ -1,20 +1,4 @@
 Package: baluard
-Version: 0.20.1
-Architecture: amd64
-Installed-Size: 132686
-Maintainer: EstebanForge
-Priority: optional
-Depends: libwebkit2gtk-4.1-0, libgtk-3-0t64, libayatana-appindicator3-1, libssh2-1, libtss2-esys-3.0.2-0t64, libtss2-mu-4.0.1-0t64, libtss2-rc0t64, libtss2-sys1t64, libtss2-tctildr0t64, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Recommends: gnome-keyring, libu2f-udev
-Description: Baluard desktop app
- (none)
-Filename: pool/main/b/baluard/Baluard_0.20.1_amd64.deb
-Size: 51677886
-MD5sum: 5d838b870a56ca3ce7a1c148710b918e
-SHA256: 3faf319b0b4508a92add7aa2fb64289b1849d4bf0c37ec312a4dc08af0953e64
-SHA512: e2a074e8d38f4d05878f911a71987329622bb63e3e0130b7f928aeca1b8e64ff19a070c3e35b5dd39f87031db0ff3690a08964ec0602d07af9db11b3ecce30d4
-
-Package: baluard
 Version: 0.20.2
 Architecture: amd64
 Installed-Size: 132675
@@ -29,4 +13,20 @@ Size: 51686432
 MD5sum: 57e19f79ebef8cd62d487d3454f42f7a
 SHA256: e6c86b37107243e7a4260ab2d2a94a3de42b88f98319015d8d9b55a6c3fb42c9
 SHA512: 6f3ca92bd65ef106968238ff1e86ba79df53ee5d2632f775cb19bf37825d310824de466a21d92453a7853eb40f940d46df6e2d93c35af8ca2d72fe956771fe23
+
+Package: baluard
+Version: 0.21.0
+Architecture: amd64
+Installed-Size: 133068
+Maintainer: EstebanForge
+Priority: optional
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0t64, libayatana-appindicator3-1, libssh2-1, libtss2-esys-3.0.2-0t64, libtss2-mu-4.0.1-0t64, libtss2-rc0t64, libtss2-sys1t64, libtss2-tctildr0t64, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: gnome-keyring, libu2f-udev
+Description: Baluard desktop app
+ (none)
+Filename: pool/main/b/baluard/Baluard_0.21.0_amd64.deb
+Size: 51806490
+MD5sum: 7296c87e7e7d31939533df6937728765
+SHA256: 59b5cfc258bc2b95c917f1d20c7bf0b2d514fc855eff55ef1579c6361b459f59
+SHA512: 617c8292e2dfd2c2d42b846fc7c3d3167e6383fc3a43ffd91267534193e40435501416ec019dc4658fae856b9cab25af93da6b69e3460aa9e8142a7680392c62
 
