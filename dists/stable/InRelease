@@ -8,20 +8,20 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Baluard package repository
-Date: Sat, 19 Dec 2026 17:03:16 UTC
+Date: Sun, 20 Dec 2026 18:12:05 UTC
 MD5Sum:
- 35241cf9fcf8cdd26110aedfadc9f1ac 1536 main/binary-amd64/Packages
- 3980a459eab3b65e225a4c56d60b4ace 668 main/binary-amd64/Packages.gz
+ 30dbb079cb7418ad1f74d98466ad91b4 1566 main/binary-amd64/Packages
+ af319744e6f460815efdb053727193af 683 main/binary-amd64/Packages.gz
 SHA256:
- 2b67d9f5b7230a99366733f42665b51d761a236ad78a439e2adb76097a63354e 1536 main/binary-amd64/Packages
- f520fadec30b579dbed901bcb6ec66c80991ef911711d7b58b1f80e1ceacfdf5 668 main/binary-amd64/Packages.gz
+ bf396c6277dc692fe087579bec0f1a5d535f98e802e33463bd803500154ac2c1 1566 main/binary-amd64/Packages
+ 4efc6c793fe147632428a957be2101840fe7f00548455a4ed0c2bdd9fd756ed6 683 main/binary-amd64/Packages.gz
 SHA512:
- e2072392d7a865d67355e2fdfe61a841c0f808387d66077092a5a521e18a9d1e3caeb3e6e6d78e7b688afad189dbeaddf35ddd2ddc4a13823b28c70b5ddba73f 1536 main/binary-amd64/Packages
- 6f3dc06e3a9d086dd5bc486081183c439ddce24aab7857d502e0b5a9bc0a4f42e9e3fd173935dca7739589ea71935db49b311f38cec8dbb6ed8d026426409a60 668 main/binary-amd64/Packages.gz
+ 7b1321d9997638a054a5ba100eb0268f195cc14bc472706c4b4fa6086c9351e648a80ff56aad6c855fc695f1c90faf5255059d40cf07b981e93cb31602ad45d4 1566 main/binary-amd64/Packages
+ 3afe79e72116b850b95225821450b0d6f8b875bd7067a53e1039f6367421465ece9fa8c7df20a6f3bb2668a3c8bfad70096d24250405e9997d7f74157a3dece9 683 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQiMxDqvxq2/ua93z4qUx1U5tdIBAUCaya41AAKCRAqUx1U5tdI
-BNk6AQDnuUCFfv67GtoUKOyNqQdudtqg+dNEVXEFfsoaKrXFJwEA26hN0zVlc7Mr
-FkTf8XSxhlsdaPsXPElZvBRDIeDpdwo=
-=75WN
+iHUEARYKAB0WIQQiMxDqvxq2/ua93z4qUx1U5tdIBAUCaygadQAKCRAqUx1U5tdI
+BEKTAP950Q3k5rR8glYz34kSHHospZASPQSeDurJJzTnbykiqQD8CVr3z9N7SdHu
+tspNHzem/7+KO7gNRXbhfBCv6RnWug4=
+=TQa2
 -----END PGP SIGNATURE-----
