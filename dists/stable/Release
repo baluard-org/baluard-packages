@@ -5,13 +5,13 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Baluard package repository
-Date: Sun, 20 Dec 2026 18:12:05 UTC
+Date: Mon, 21 Dec 2026 14:41:47 UTC
 MD5Sum:
- 30dbb079cb7418ad1f74d98466ad91b4 1566 main/binary-amd64/Packages
- af319744e6f460815efdb053727193af 683 main/binary-amd64/Packages.gz
+ 2819067cbf930d4efb9c9c3250c2b728 1596 main/binary-amd64/Packages
+ c88f3bc4dc73384121b313f476f9efda 679 main/binary-amd64/Packages.gz
 SHA256:
- bf396c6277dc692fe087579bec0f1a5d535f98e802e33463bd803500154ac2c1 1566 main/binary-amd64/Packages
- 4efc6c793fe147632428a957be2101840fe7f00548455a4ed0c2bdd9fd756ed6 683 main/binary-amd64/Packages.gz
+ 3af1b711b0b6e39bc7cc1259d1d08b049194b465de2f2ed67f5e7b167875d654 1596 main/binary-amd64/Packages
+ 3011011f95011988530968ff04561a8b5b934260cfb1955e0574fa987b5284ab 679 main/binary-amd64/Packages.gz
 SHA512:
- 7b1321d9997638a054a5ba100eb0268f195cc14bc472706c4b4fa6086c9351e648a80ff56aad6c855fc695f1c90faf5255059d40cf07b981e93cb31602ad45d4 1566 main/binary-amd64/Packages
- 3afe79e72116b850b95225821450b0d6f8b875bd7067a53e1039f6367421465ece9fa8c7df20a6f3bb2668a3c8bfad70096d24250405e9997d7f74157a3dece9 683 main/binary-amd64/Packages.gz
+ 3bf291ea9b142da4f759cfa3bccc9bc1c2a7fbfa7959f61a6aecb3558b94515bf29f5c28d05c3af3c1470d21d1df76f5beda353119fd19381ae72414a169c4bc 1596 main/binary-amd64/Packages
+ 1a824985167985b0a40971b5c24bb9164fb3abda3bd1281f3430f476e0d8b5c12fa2abebf154e712234d8a8407d8819c43a853d32d0abe89bcbabf8eb3ff325a 679 main/binary-amd64/Packages.gz
